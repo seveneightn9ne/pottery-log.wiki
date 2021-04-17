@@ -11,17 +11,18 @@ App Console: https://www.dropbox.com/developers/apps?_tk=pilot_lp&_ad=topbar4&_c
 
 The basic code to get a list of files in your dropbox account based on the app console definition should be something like the following
 
-<
-        import { Dropbox } from 'dropbox'
-        const dbx = new Dropbox({ accessToken: '[[ ACCESS TOKEN ]]' });
-        dbx.filesListFolder({path: ''})
-          .then((response: any) => {
-            console.log(response);
-          })
-          .catch((err: any) => {
-            console.log(err);
-          });
+<> 
+>         import { Dropbox } from 'dropbox'
+>         const dbx = new Dropbox({ accessToken: '[[ ACCESS TOKEN ]]' });
+>         dbx.filesListFolder({path: ''})
+>           .then((response: any) => {
+>             console.log(response);
+>          })
+>          .catch((err: any) => {
+>            console.log(err);
+>          });
 >
+
 There are Typescript (and Javascript) examples for basic functionality here - https://github.com/dropbox/dropbox-sdk-js/blob/main/examples/typescript/node/basic.ts
 
 After installing the dropbox package when I have code attempting to access it I am constantly getting an error that it can't resolve 'crypto' package from dropbox-sdk.min.js even without trying to execute this code.
