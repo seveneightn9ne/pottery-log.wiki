@@ -1,8 +1,9 @@
 There is no true SDK for react/expo applications, but it requires some additional work to get it working (not that I have yet).
 
-Package: https://github.com/dropbox/dropbox-sdk-js
-https://dropbox.github.io/dropbox-sdk-js/
-https://github.com/perry-mitchell/react-native-dropbox-sdk (not tried yet - possibly useful)
+Package: 
+* https://github.com/dropbox/dropbox-sdk-js
+* https://dropbox.github.io/dropbox-sdk-js/
+* https://github.com/perry-mitchell/react-native-dropbox-sdk (deprecated)
 
 Basic Configuration
 - You need to go to the Dropbox App Console and create an application that the integration will work with. This ultimately should be limited to just an app folder with limited access. When ready it looks like we need to request a production version of this App definition. Once defined, generate an "Access Token" which will need to be included in your Dropbox call in the application.
