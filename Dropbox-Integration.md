@@ -26,17 +26,18 @@ There are Typescript (and Javascript) examples for basic functionality here - ht
 
 After installing the dropbox package, when I have code attempting to access it I am constantly getting an error that it can't resolve 'crypto' package from dropbox-sdk.min.js even without trying to execute this code.
 
->Failed building JavaScript bundle.
->Unable to resolve module crypto from D:\Development\ProjectC\PotteryLog\github\pottery-local\pottery-log\node_modules\dropbox\dist\Dropbox-sdk.min.js: crypto could not be found within the project.>
+> Failed building JavaScript bundle.
+> Unable to resolve module crypto from D:\Development\ProjectC\PotteryLog\github\pottery-local\pottery-log\node_modules\dropbox\dist\Dropbox-sdk.min.js: crypto could not be found within the project.>
 
 There is various information suggesting newer versions of crypto-js won't work in environments that don't have a native cryptography functionality (including react native) with the later versions of crypto-js (4.0 and above). In this case you are encourage to use package version 3.1.9-1 which was later copied to 3.3.0. 
-The following issue was raised against the SDK for this error, although I haven't yet managed to get it working.
+The following issue was raised against the SDK for this error, although I haven't yet managed to get what it identifies working.
 https://github.com/dropbox/dropbox-sdk-js/issues/614
+
 This may also be useful to troubleshoot
-https://stackoverflow.com/questions/52697108/unable-to-resolve-module-crypto-in-reactnative
-https://github.com/auth0/react-native-auth0/issues/276
-https://github.com/brix/crypto-js/issues/256
-https://github.com/brix/crypto-js/issues/273
+* https://stackoverflow.com/questions/52697108/unable-to-resolve-module-crypto-in-reactnative
+* https://github.com/auth0/react-native-auth0/issues/276
+* https://github.com/brix/crypto-js/issues/256
+* https://github.com/brix/crypto-js/issues/273
 
 ## Required Functionality for Integration
 It is proposed the following should be considered when implementing Dropbox integration (or other cloud storage solutions) 
