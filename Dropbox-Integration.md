@@ -10,8 +10,7 @@ Basic Configuration
 App Console: https://www.dropbox.com/developers/apps?_tk=pilot_lp&_ad=topbar4&_camp=myapps
 
 The basic code to get a list of files in your dropbox account based on the app console definition should be something like the following
-
-<> 
+ 
 >         import { Dropbox } from 'dropbox'
 >         const dbx = new Dropbox({ accessToken: '[[ ACCESS TOKEN ]]' });
 >         dbx.filesListFolder({path: ''})
@@ -25,10 +24,10 @@ The basic code to get a list of files in your dropbox account based on the app c
 
 There are Typescript (and Javascript) examples for basic functionality here - https://github.com/dropbox/dropbox-sdk-js/blob/main/examples/typescript/node/basic.ts
 
-After installing the dropbox package when I have code attempting to access it I am constantly getting an error that it can't resolve 'crypto' package from dropbox-sdk.min.js even without trying to execute this code.
+After installing the dropbox package, when I have code attempting to access it I am constantly getting an error that it can't resolve 'crypto' package from dropbox-sdk.min.js even without trying to execute this code.
 
-<Failed building JavaScript bundle.
-Unable to resolve module crypto from D:\Development\ProjectC\PotteryLog\github\pottery-local\pottery-log\node_modules\dropbox\dist\Dropbox-sdk.min.js: crypto could not be found within the project.>
+>Failed building JavaScript bundle.
+>Unable to resolve module crypto from D:\Development\ProjectC\PotteryLog\github\pottery-local\pottery-log\node_modules\dropbox\dist\Dropbox-sdk.min.js: crypto could not be found within the project.>
 
 There is various information suggesting newer versions of crypto-js won't work in environments that don't have a native cryptography functionality (including react native) with the later versions of crypto-js (4.0 and above). In this case you are encourage to use package version 3.1.9-1 which was later copied to 3.3.0. 
 The following issue was raised against the SDK for this error, although I haven't yet managed to get it working.
