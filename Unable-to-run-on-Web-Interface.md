@@ -14,6 +14,14 @@ As the web interface is still in beta, there are some components not quite compl
 npm install "react-native-web@0.11.7"
 [https://stackoverflow.com/questions/59565289/asyncstorage-module-not-found-in-expo-build-notifications]
 
+Something custom will need to be done for the following in the web interface
+* ActivityIndicator (used for import/export)
+* DatePicker
+* Alert (raise messages for numerous situations)
+* Animated (Keyboard Aware Scroll View)
+* AppRegistry (registerRootComponent)
+* perhaps more ...
+
 Unfortunately this previous version didn't support DatePicker which we also use.
 
 As such, to use the web interface we will either need to do some conditional work arounds to support it, or just wait until react-native-web finishes the support of the web interface.
