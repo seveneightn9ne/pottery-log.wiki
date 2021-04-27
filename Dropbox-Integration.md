@@ -57,5 +57,5 @@ https://github.com/tinycreative/react-native-dropbox-chooser
 
 ## Potential Options
 * Check for Wifi connection before uploading/downloading from Dropbox. 
-** https://www.npmjs.com/package/react-native-wifi-reborn 
-** https://medium.com/@codingtownindia/react-native-android-wifi-81af0e10d866 (Android specific)
+*     https://www.npmjs.com/package/react-native-wifi-reborn 
+*     https://medium.com/@codingtownindia/react-native-android-wifi-81af0e10d866 (Android specific)
