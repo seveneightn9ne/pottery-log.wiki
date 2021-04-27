@@ -54,3 +54,8 @@ It is proposed the following should be considered when implementing Dropbox inte
 ## Additional Integration Options
 The following is not the expected method for integrating for this app, but may prove useful otherwise
 https://github.com/tinycreative/react-native-dropbox-chooser
+
+## Potential Options
+* Check for Wifi connection before uploading/downloading from Dropbox. 
+** https://www.npmjs.com/package/react-native-wifi-reborn 
+** https://medium.com/@codingtownindia/react-native-android-wifi-81af0e10d866 (Android specific)
