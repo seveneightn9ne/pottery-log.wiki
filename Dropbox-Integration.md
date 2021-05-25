@@ -62,3 +62,4 @@ https://github.com/tinycreative/react-native-dropbox-chooser
 
 ## How to create / interact with webpack.config.js
 https://docs.expo.io/guides/customizing-webpack/
+This is relevant for the Dropbox installation identified in https://github.com/dropbox/dropbox-sdk-js/issues/614
